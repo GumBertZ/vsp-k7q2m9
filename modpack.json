@@ -1,6 +1,6 @@
 {
   "name": "pk",
-  "version": "1.4.0-prova",
+  "version": "1.4.1-prova",
   "minecraft": "1.21.1",
   "neoforge": "21.1.252",
   "loader": {
@@ -13,15 +13,6 @@
   ],
   "config_exclude": [],
   "mods": [
-    {
-      "id": "aeronautics_bundled",
-      "version": "1.3.2",
-      "file": "create-aeronautics-bundled-1.21.1-1.3.2.jar",
-      "sha1": "ddbe9cbc25e8f663218aa1e9fdfc4b99f0e11e4b",
-      "size": 33123131,
-      "source": "modrinth",
-      "side": "both"
-    },
     {
       "id": "attributefix",
       "version": "21.1.2",
@@ -347,15 +338,6 @@
       "side": "both"
     },
     {
-      "id": "sable",
-      "version": "2.0.6",
-      "file": "sable-neoforge-1.21.1-2.0.6.jar",
-      "sha1": "cf46f7e8c1511f170abcdbee739944f0540549bf",
-      "size": 12986135,
-      "source": "modrinth",
-      "side": "both"
-    },
-    {
       "id": "searchables",
       "version": "1.0.2",
       "file": "Searchables-neoforge-1.21.1-1.0.2.jar",
@@ -426,6 +408,16 @@
       "id": "moreculling",
       "version": "1.0.11",
       "motiu": "No te versio per a Sodium 0.8 (la 1.0.6 peta en dibuixar el mon; la 1.0.11 declara Sodium inferior a 0.8.0). Fora de la variant de prova el 2026-11-12."
+    },
+    {
+      "id": "aeronautics_bundled",
+      "version": "1.3.2",
+      "motiu": "Fora per decisio d'Albert (2026-11-15): Aeronautics queda per a una expansio futura."
+    },
+    {
+      "id": "sable",
+      "version": "2.0.6",
+      "motiu": "Fora per decisio d'Albert (2026-11-15): Aeronautics queda per a una expansio futura."
     }
   ]
 }
