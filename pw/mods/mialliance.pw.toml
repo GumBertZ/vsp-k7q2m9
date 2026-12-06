@@ -1,8 +1,8 @@
 name = "mialliance"
-filename = "mialliance-4.5.3-vc2.jar"
+filename = "mialliance-4.5.3-vc3.jar"
 side = "both"
 
 [download]
-url = "https://github.com/GumBertZ/vsp-k7q2m9/releases/download/jars-proves/mialliance-4.5.3-vc2.jar"
+url = "https://github.com/GumBertZ/vsp-k7q2m9/releases/download/jars-proves/mialliance-4.5.3-vc3.jar"
 hash-format = "sha256"
-hash = "6c6a2cee78a83dbe13136fb66d492f9159f44ee3aac050d7ae4d3c58a9cea944"
+hash = "175a71cb9a07e5f780614ad2c744854ffcc7e2c62c2287f95407edc04a22a1f4"

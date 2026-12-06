@@ -451,7 +451,7 @@ metafile = true
 
 [[files]]
 file = "mods/mialliance.pw.toml"
-hash = "c384ad7631953c5cc23d6c302cc3133aa04d8621265d7a0cdd850327bef09027"
+hash = "8d9e8295733e3a123722801a9e147e70adfd0feba80459d11e12f07e240150de"
 metafile = true
 
 [[files]]

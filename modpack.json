@@ -1,6 +1,6 @@
 {
   "name": "pk",
-  "version": "1.5.1-proves",
+  "version": "1.5.2-proves",
   "minecraft": "1.21.1",
   "neoforge": "21.1.252",
   "loader": {
@@ -312,10 +312,10 @@
     },
     {
       "id": "mialliance",
-      "version": "4.5.3-vc2",
-      "file": "mialliance-4.5.3-vc2.jar",
-      "sha1": "0f0a354633809afdebb5024e87c301958bb99fd6",
-      "size": 21310135,
+      "version": "4.5.3-vc3",
+      "file": "mialliance-4.5.3-vc3.jar",
+      "sha1": "f5c7fa4654f4f951379e36fed9cbeba4b4235e0f",
+      "size": 21309887,
       "source": "local",
       "side": "both"
     },

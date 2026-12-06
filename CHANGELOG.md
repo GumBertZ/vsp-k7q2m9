@@ -1,5 +1,9 @@
 # Canvis
 
+## 1.5.2-proves (2026-12-06)
+
+- Mi Alliance 4.5.3-vc3: els Mi ja no salten desmesuradament (a la 1.21 la forca de salt passa a valer per a totes les criatures; el valor antic nomes afectava cavalls).
+
 ## 1.5.1-proves (2026-12-06)
 
 - Fora el Gravestone (i la seva configuracio): en morir ja no queda una lapida.
