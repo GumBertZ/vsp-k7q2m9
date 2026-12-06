@@ -5,11 +5,11 @@ keepExperience = true
 #Keep player score after death.
 keepScore = true
 #Keep player hunger after death.
-keepHunger = false
+keepHunger = true
 #Keep player saturation after death.
-keepSaturation = false
+keepSaturation = true
 #Keep player potion effects after death.
-keepPotionEffects = false
+keepPotionEffects = true
 #Damage player's items durability after death.
 applyDurabilityPenalty = true
 #Keep all slots without clarifying like vanilla rule.

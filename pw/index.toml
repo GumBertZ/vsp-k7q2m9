@@ -240,7 +240,7 @@ preserve = true
 
 [[files]]
 file = "config/keepinventory-common.toml"
-hash = "2132f30d21e9195953acfcdfcd8421265d5645c1633df746a30a846a7453d10c"
+hash = "a97b371c7a8bd8af04b9d26da6fda534e173607adfdb9dc7b332ad11307e0d99"
 
 [[files]]
 file = "config/lithium.properties"
