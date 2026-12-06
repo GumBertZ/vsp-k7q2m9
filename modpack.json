@@ -1,6 +1,6 @@
 {
   "name": "pk",
-  "version": "1.5.0-proves",
+  "version": "1.5.1-proves",
   "minecraft": "1.21.1",
   "neoforge": "21.1.252",
   "loader": {
@@ -221,15 +221,6 @@
       "side": "both"
     },
     {
-      "id": "gravestone",
-      "version": "1.21.1-1.0.33",
-      "file": "gravestone-neoforge-1.21.1-1.0.33.jar",
-      "sha1": "accaf6fafae7266602cdd64f1c73e8b04d949c17",
-      "size": 318647,
-      "source": "local",
-      "side": "both"
-    },
-    {
       "id": "hbm",
       "version": "1.0.7",
       "file": "hbm-neoforge-1.0.7-1.21.1.jar",
@@ -281,6 +272,15 @@
       "sha1": "157f6d2bd7b9f775413a3d3fe7494092a353a1dc",
       "size": 69435,
       "source": "modrinth",
+      "side": "both"
+    },
+    {
+      "id": "keepinventory",
+      "version": "1.15.2",
+      "file": "keepinventory-1.21-v1.15.2-29.05.2025.jar",
+      "sha1": "94a7ccfeb04f8b64c2d6e1fd57f5aecee9642b6d",
+      "size": 120698,
+      "source": "local",
       "side": "both"
     },
     {

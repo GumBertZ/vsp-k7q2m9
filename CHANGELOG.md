@@ -1,5 +1,10 @@
 # Canvis
 
+## 1.5.1-proves (2026-12-06)
+
+- Fora el Gravestone (i la seva configuracio): en morir ja no queda una lapida.
+- Dins el Configurable KeepInventory 1.15.2: en morir es conserva tot l'inventari, amb un 10 % menys d'experiencia i de durabilitat.
+
 ## 1.5.0-proves (2026-12-06)
 - Variant per al servidor de proves (branca `proves`). No es el pack del servidor de sempre.
 - Entren: Superb Warfare 0.8.9.2 (amb Kotlin for Forge 5.13.0), ProjectE PE1.1.0, HBM's Nuclear Tech: Continuum 1.0.7 (amb Golem Core 1.0.7) i The Mi Alliance: Invasion! 4.5.3 adaptat a NeoForge 1.21.1 (compilacio propia vc2, nomes per a aquestes proves).

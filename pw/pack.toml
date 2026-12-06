@@ -1,11 +1,11 @@
 name = "pk"
-version = "1.5.0-proves"
+version = "1.5.1-proves"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "231f164917b3f133526bff5c67b900804123d5d26413624681379d1af75e6b6b"
+hash = "60e02cd45701e9e573f80879211d9a74b15a91fbe74aff00b6c4f83991a7675a"
 
 [versions]
 minecraft = "1.21.1"

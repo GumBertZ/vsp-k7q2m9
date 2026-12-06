@@ -190,15 +190,6 @@ hash = "cc59fb1039726fda3ab1eb69b06d9b9aebb7496604ea579cfb735bc5377e7825"
 preserve = true
 
 [[files]]
-file = "config/gravestone-client.toml"
-hash = "6509ae4ffdec69d81c54f5d52e42c6d7d507b68bd019e658486b37908c1a7ed8"
-preserve = true
-
-[[files]]
-file = "config/gravestone-server.toml"
-hash = "d6bee13ae45904562fc651630ce48fa4e70cd3853fe2f488403c9b67d0c74c2a"
-
-[[files]]
 file = "config/healthbars-client.toml"
 hash = "fb9274cc4601965abead2e834cb2b8681ffee50bff23f254235f6689eb885bad"
 preserve = true
@@ -246,6 +237,10 @@ preserve = true
 file = "config/jei/recipe-category-sort-order.ini"
 hash = "f6189d1ae445aa0632fb15115965e9ee418396cae1e4e7a7b3888ea077b02a76"
 preserve = true
+
+[[files]]
+file = "config/keepinventory-common.toml"
+hash = "2132f30d21e9195953acfcdfcd8421265d5645c1633df746a30a846a7453d10c"
 
 [[files]]
 file = "config/lithium.properties"
@@ -405,11 +400,6 @@ hash = "2bdf4378083467766b9460685b76629fa22158c48cae3461ab677f0f4ba12e84"
 metafile = true
 
 [[files]]
-file = "mods/gravestone.pw.toml"
-hash = "c1da926239aae9693150bb29e8db0a0008a63f1da498d30a7b3f46f93748f6a8"
-metafile = true
-
-[[files]]
 file = "mods/hbm.pw.toml"
 hash = "c14dc5ac35979c9718b1eb157e91c0c81366e36afc85805570e1c95970f569ae"
 metafile = true
@@ -437,6 +427,11 @@ metafile = true
 [[files]]
 file = "mods/jungle_treehouse_village.pw.toml"
 hash = "b1154303f1513784ec1c482616c8ee5bb05efe996f7bfa29c1cd75277f28a9f3"
+metafile = true
+
+[[files]]
+file = "mods/keepinventory.pw.toml"
+hash = "b8c9367125fd6931c2f7cf7ec61e6c1345565e5486c61c2830394c30debe6421"
 metafile = true
 
 [[files]]

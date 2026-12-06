@@ -1,0 +1,8 @@
+name = "keepinventory"
+filename = "keepinventory-1.21-v1.15.2-29.05.2025.jar"
+side = "both"
+
+[download]
+url = "https://github.com/GumBertZ/vsp-k7q2m9/releases/download/jars-proves/keepinventory-1.21-v1.15.2-29.05.2025.jar"
+hash-format = "sha256"
+hash = "8d55d049d1c082bbb8de596a37d762cbe613ee39cb3326c5580d591c6ea40dab"
