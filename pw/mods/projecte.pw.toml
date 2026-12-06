@@ -1,0 +1,8 @@
+name = "projecte"
+filename = "ProjectE-1.21.1-PE1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/GumBertZ/vsp-k7q2m9/releases/download/jars-proves/ProjectE-1.21.1-PE1.1.0.jar"
+hash-format = "sha256"
+hash = "fec9389d8b70fcf87331a0bcc41b78ada79c1e6326ef02a7bb6db9a1d5a4c48b"

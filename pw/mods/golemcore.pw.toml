@@ -1,0 +1,8 @@
+name = "golemcore"
+filename = "golemcore-neoforge-1.0.7-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/GumBertZ/vsp-k7q2m9/releases/download/jars-proves/golemcore-neoforge-1.0.7-1.21.1.jar"
+hash-format = "sha256"
+hash = "0e53b8e9665858c4743ec6c363c4d3b97318cf35d45291fb455f56f2dd5c9c0e"

@@ -400,8 +400,18 @@ hash = "960fb33c17aca9c635f99009c1f16d75c312d043e302a599f6ce8040452079e6"
 metafile = true
 
 [[files]]
+file = "mods/golemcore.pw.toml"
+hash = "2bdf4378083467766b9460685b76629fa22158c48cae3461ab677f0f4ba12e84"
+metafile = true
+
+[[files]]
 file = "mods/gravestone.pw.toml"
 hash = "c1da926239aae9693150bb29e8db0a0008a63f1da498d30a7b3f46f93748f6a8"
+metafile = true
+
+[[files]]
+file = "mods/hbm.pw.toml"
+hash = "c14dc5ac35979c9718b1eb157e91c0c81366e36afc85805570e1c95970f569ae"
 metafile = true
 
 [[files]]
@@ -430,6 +440,11 @@ hash = "b1154303f1513784ec1c482616c8ee5bb05efe996f7bfa29c1cd75277f28a9f3"
 metafile = true
 
 [[files]]
+file = "mods/kotlinforforge.pw.toml"
+hash = "52be2f8af37fa9a10f817b3a676e56c9cdf33a3632048d8e922312878244b794"
+metafile = true
+
+[[files]]
 file = "mods/lithium.pw.toml"
 hash = "b8ce87d9a7164676e68e69e9e6706cd6e9123b1fe740612b1ba39b43ce8675ef"
 metafile = true
@@ -437,6 +452,11 @@ metafile = true
 [[files]]
 file = "mods/maxhealthfix.pw.toml"
 hash = "4001d2b92e816ec91524967e1a0dd83c59da461214edf7ad246084fb22c02bc9"
+metafile = true
+
+[[files]]
+file = "mods/mialliance.pw.toml"
+hash = "c384ad7631953c5cc23d6c302cc3133aa04d8621265d7a0cdd850327bef09027"
 metafile = true
 
 [[files]]
@@ -460,6 +480,11 @@ hash = "c99c5bac469e8d6ece5aae80f08635e3bbb8367f0c586b6288573c725faefe69"
 metafile = true
 
 [[files]]
+file = "mods/projecte.pw.toml"
+hash = "c346e0ac3017f2b043301de67859bd2acb73609d944f7c75e7ca26eec3baa98b"
+metafile = true
+
+[[files]]
 file = "mods/puzzleslib.pw.toml"
 hash = "453a82176c41de35cd8363d2d2c52ac583389359de899f418824bda6fc50cc19"
 metafile = true
@@ -477,6 +502,11 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "2a001cdb3d5ac4970d422914083c27380eba8ebd40dfd435754fe6566ba78beb"
+metafile = true
+
+[[files]]
+file = "mods/superbwarfare.pw.toml"
+hash = "de7d408caa68736d7d304cfe8c9fb2cbe5c60d93bd02bbb2972bc68e4cda4eba"
 metafile = true
 
 [[files]]

@@ -1,5 +1,11 @@
 # Canvis
 
+## 1.5.0-proves (2026-12-06)
+- Variant per al servidor de proves (branca `proves`). No es el pack del servidor de sempre.
+- Entren: Superb Warfare 0.8.9.2 (amb Kotlin for Forge 5.13.0), ProjectE PE1.1.0, HBM's Nuclear Tech: Continuum 1.0.7 (amb Golem Core 1.0.7) i The Mi Alliance: Invasion! 4.5.3 adaptat a NeoForge 1.21.1 (compilacio propia vc2, nomes per a aquestes proves).
+- Golem Core, HBM, ProjectE i Mi Alliance es baixen del Release `jars-proves` d'aquest repositori.
+- La resta (41 mods i configuracions), igual que a la 1.4.1-prova. El pack passa a 47 mods.
+
 ## 1.3.0 (2026-11-12)
 - ToroHealth surt del pack: el seu autor no permet que eines de tercers el baixin i no es pot servir sense redistribuir-lo.
 - Entren Health Bars (vida de les criatures a la pantalla i al mon; amb la seva llibreria Puzzles Lib) i Damage Numbers (numeros de dany en colpejar), tots de Modrinth i nomes de client.

@@ -1,6 +1,6 @@
 {
   "name": "pk",
-  "version": "1.4.1-prova",
+  "version": "1.5.0-proves",
   "minecraft": "1.21.1",
   "neoforge": "21.1.252",
   "loader": {
@@ -212,11 +212,29 @@
       "side": "both"
     },
     {
+      "id": "golemcore",
+      "version": "1.0.7",
+      "file": "golemcore-neoforge-1.0.7-1.21.1.jar",
+      "sha1": "5dd62fb71a5a211d0220ecc49bf1b70a9b6b62d3",
+      "size": 1986620,
+      "source": "local",
+      "side": "both"
+    },
+    {
       "id": "gravestone",
       "version": "1.21.1-1.0.33",
       "file": "gravestone-neoforge-1.21.1-1.0.33.jar",
       "sha1": "accaf6fafae7266602cdd64f1c73e8b04d949c17",
       "size": 318647,
+      "source": "local",
+      "side": "both"
+    },
+    {
+      "id": "hbm",
+      "version": "1.0.7",
+      "file": "hbm-neoforge-1.0.7-1.21.1.jar",
+      "sha1": "d31f73c5741fe47cccfe91edaeec7c0bc59f6c57",
+      "size": 72042954,
       "source": "local",
       "side": "both"
     },
@@ -266,6 +284,15 @@
       "side": "both"
     },
     {
+      "id": "kotlinforforge",
+      "version": "5.13.0",
+      "file": "kotlinforforge-5.13.0-all.jar",
+      "sha1": "b1d5563f4e3db9ec4a4a2b371560aa171d6de237",
+      "size": 7364729,
+      "source": "modrinth",
+      "side": "both"
+    },
+    {
       "id": "lithium",
       "version": "0.15.0+mc1.21.1",
       "file": "lithium-neoforge-0.15.0+mc1.21.1.jar",
@@ -281,6 +308,15 @@
       "sha1": "56243df705c150933642f7108b0d882322147d63",
       "size": 20034,
       "source": "modrinth",
+      "side": "both"
+    },
+    {
+      "id": "mialliance",
+      "version": "4.5.3-vc2",
+      "file": "mialliance-4.5.3-vc2.jar",
+      "sha1": "0f0a354633809afdebb5024e87c301958bb99fd6",
+      "size": 21310135,
+      "source": "local",
       "side": "both"
     },
     {
@@ -320,6 +356,15 @@
       "side": "both"
     },
     {
+      "id": "projecte",
+      "version": "PE1.1.0",
+      "file": "ProjectE-1.21.1-PE1.1.0.jar",
+      "sha1": "24fb5997727453a15e956522761a3f586e646c2a",
+      "size": 2426228,
+      "source": "local",
+      "side": "both"
+    },
+    {
       "id": "puzzleslib",
       "version": "21.1.66",
       "file": "puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
@@ -354,6 +399,15 @@
       "size": 1292934,
       "source": "modrinth",
       "side": "client"
+    },
+    {
+      "id": "superbwarfare",
+      "version": "0.8.9.2-hotfix",
+      "file": "superbwarfare-0.8.9.2-hotfix-mc1.21.1-e0c2b27f.jar",
+      "sha1": "e62188c36582bf17c968593061bec7de2e3a9649",
+      "size": 41638430,
+      "source": "modrinth",
+      "side": "both"
     },
     {
       "id": "t_and_t",
